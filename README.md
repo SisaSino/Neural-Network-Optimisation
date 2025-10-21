@@ -55,4 +55,9 @@ Fashion-MNIST is automatically downloaded via PyTorch:
 - Best Model Accuracy: 87.86%
 - Optimal Hyperparameters: LR=0.001, 128 neurons, Dropout=0.0
 
+## Note on reproducibility
+Due to the random initialization of weight and the stochastic nature of my training process, the exact confusion matrix and final accuract my mary (slightly) each time the notebook is re-run. However the overall patterns regrading hyperparameter performance remain consistent.
+
+## Use of AI
+A few AI tools were used to understand how the libraries used work and PyTorch syntax instead of visiting formal documentation, and it was used heavily to debug and interpreting error messages. All experimental decisions and tasks are my own work. The AI was not used to generate any part of the final solution or write any sections of the report.
 
