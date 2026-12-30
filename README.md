@@ -1,4 +1,4 @@
-# CSC2042S Assignmnent 4: Fashion-MNIST Neural Network Optimisation
+# Neural Network Optimisation
 
 ## Author
 Sisa Sinovuyo Shibane
